@@ -26,7 +26,7 @@ I build full-stack apps and AI-powered tools, from a personal-agent app to a Web
 
 ## 🚀 Currently working on
 
-- 🃏 **[Wildcard](https://github.com/Son9502/Wildcard)** – Personal-agent app (React Native/Expo, TypeScript, Supabase) with an always-on Anthropic-powered assistant and per-user row-level security.
+- 🃏 **[Wildcard]** – Personal-agent app (React Native/Expo, TypeScript, Supabase) with an always-on Anthropic-powered assistant and per-user row-level security.
 - 🎂 **[Carmen](https://github.com/Son9502/personal-crm)** – Local-first macOS personal CRM (Python/FastAPI, React/TypeScript, SQLCipher) that drafts birthday and holiday messages ahead of time and sends them through iMessage only after you approve, with a daily digest you can answer by text. Encrypted and on your Mac, with 950+ tests.
 - 🎞️ **[Film Log](https://filmlog-theta.vercel.app)** ([code](https://github.com/Son9502/Film-Log)) – Offline-first app for film photographers with cross-device cloud sync, bulk scan import, GPS location journals, and 28 achievements.
 - 🏴‍☠️ **[OPTCG Match Sim](https://son9502.github.io/optcg/)** ([code](https://github.com/Son9502/optcg)) – Java rules engine and practice tool for a trading card game, backed by a text-to-game-logic pipeline that makes 87.5% of 2,300+ cards playable, and 370 JUnit tests.
