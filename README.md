@@ -12,7 +12,7 @@ I build full-stack apps and AI-powered tools, from a personal-agent app to a Web
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Calibri&color=6E7781&pause=1500&center=true&vCenter=true&width=500&height=40&lines=Software+Developer;Aspiring+AI+Engineer;Musician+%26+Film+Photographer" alt="Software Developer, Aspiring AI Engineer, Musician and Film Photographer"></p>
 
-- 🔎 **Open to:** Full-Stack, Backend, Systems Test, and AI Engineering roles
+- 🔎 **Open to:** Full-Stack, Backend, Systems Test, Product and AI Engineering roles
 - 📫 **Reach me:** [sotout02@gmail.com](mailto:sotout02@gmail.com)
 
 ## 🛠️ Skills
