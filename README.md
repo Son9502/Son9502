@@ -12,7 +12,7 @@ I build full-stack apps and AI-powered tools, from a personal-agent app to a Web
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Calibri&color=6E7781&pause=1500&center=true&vCenter=true&width=500&height=40&lines=Software+Developer;Aspiring+AI+Engineer;Musician+%26+Film+Photographer" alt="Software Developer, Aspiring AI Engineer, Musician and Film Photographer"></p>
 
-- 🔎 **Open to:** Full-Stack, Backend, Systems Test, Product and AI Engineering roles
+- 🔎 **Open to:** Product, Forward-Deployment, AI, Backend, and Full-Stack Engineering roles
 - 📫 **Reach me:** [sotout02@gmail.com](mailto:sotout02@gmail.com)
 
 ## 🛠️ Skills
@@ -20,17 +20,26 @@ I build full-stack apps and AI-powered tools, from a personal-agent app to a Web
 | Area | Tools |
 |------|-------|
 | **Languages** | Python, Java, Go, C, JavaScript, TypeScript, SQL, HTML, CSS |
-| **Frameworks & Libraries** | React, Expo, Asyncio, JUnit |
-| **Data & AI** | Supabase (PostgreSQL), Firebase (Firestore), Anthropic API |
-| **DevOps & Tools** | Docker, Git, Kubernetes, Postman, Maven, Bugzilla |
+| **Frameworks & Libraries** | React, React Native, Expo, FastAPI, Asyncio, JUnit |
+| **Data & AI** | Supabase (PostgreSQL), Firebase (Firestore), SQLCipher, Anthropic/Claude |
+| **DevOps & Tools** | Docker, Git, Kubernetes, Postman, Maven, Playwright, Vitest |
 
-## 🚀 Currently working on
+## 🚀 Featured projects
 
-- 🃏 **Wildcard** – Personal-agent app (React Native/Expo, TypeScript, Supabase) with an always-on Anthropic-powered assistant and per-user row-level security.
+**Active development**
+
 - 🎂 **[Carmen](https://github.com/Son9502/personal-crm)** – Local-first macOS personal CRM (Python/FastAPI, React/TypeScript, SQLCipher) that drafts birthday and holiday messages ahead of time and sends them through iMessage only after you approve, with a daily digest you can answer by text. Encrypted and on your Mac, with 950+ tests.
-- 🎞️ **[Film Log](https://filmlog-theta.vercel.app)** ([code](https://github.com/Son9502/Film-Log)) – Offline-first app for film photographers with cross-device cloud sync, bulk scan import, GPS location journals, and 28 achievements.
-- 🏴‍☠️ **[OPTCG Match Sim](https://son9502.github.io/optcg/)** ([code](https://github.com/Son9502/optcg)) – Java rules engine and practice tool for a trading card game, backed by a text-to-game-logic pipeline that makes 87.5% of 2,300+ cards playable, and 370 JUnit tests.
-- 🔵 **[ColorVerse](https://son9502.github.io/ColorVerse/)** ([code](https://github.com/Son9502/ColorVerse)) – WebGL color-space explorer (JavaScript, Three.js, Firebase) for browsing RGB and HSL as 3-D shapes, plus Color Golf, a color-matching game with daily holes and server-verified leaderboards.
+- ✈️ **[Odessie](https://github.com/Son9502/odessie)** – Chat-based travel-planning assistant built with Python, FastAPI, React, Supabase, and an LLM tool-calling agent. V1 searches flights and explains recommendations without booking or taking payment.
+- 🏴‍☠️ **[OPTCG Match Sim](https://github.com/Son9502/optcg)** – Java rules engine and terminal practice tool for One Piece Card Game, with starter decks, legal-move handling, AI opponents, and a text-to-card-effect pipeline.
+
+**Built, shipped, and maintained**
+
+- 🎞️ **[Film Log](https://filmlog-theta.vercel.app)** ([code](https://github.com/Son9502/Film-Log)) – Offline-first film photography app with roll and frame tracking, scan import, GPS journals, development tools, cloud sync, 28 badges, and sharing.
+- 🔵 **[ColorVerse](https://son9502.github.io/ColorVerse/)** ([code](https://github.com/Son9502/ColorVerse)) – WebGL color-space explorer built with JavaScript and Three.js, featuring RGB/HSL 3-D shapes, color harmonies, and a golf-style color matching game with Firebase leaderboards.
+
+**On hold**
+
+- 🃏 **[Wildcard](https://github.com/Son9502/Wildcard)** – Persona-inspired personal-agent app (React Native/Expo, TypeScript, Supabase) with daily planning, relationship tracking, specialized personas, and a progression system.
 
 ## 🌱 Currently learning
 
