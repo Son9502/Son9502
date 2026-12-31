@@ -6,9 +6,9 @@
 <tr>
 <td valign="top" width="58%">
 
-<p align="center"><b>I'm Soughtout Olasupo-Ojo</b></p>
+<p align="center"><b>I'm Soughtout Ojo</b></p>
 
-I build full-stack apps and AI-powered tools, from a personal-agent app to a WebGL color explorer. I like turning messy problems into simple, useful software.
+I build full-stack apps and AI-powered tools, from a local-first personal CRM to a WebGL color explorer. I like turning messy problems into simple, useful software.
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Calibri&color=6E7781&pause=1500&center=true&vCenter=true&width=500&height=40&lines=Software+Developer;Aspiring+AI+Engineer;Musician+%26+Film+Photographer" alt="Software Developer, Aspiring AI Engineer, Musician and Film Photographer"></p>
 
@@ -26,20 +26,22 @@ I build full-stack apps and AI-powered tools, from a personal-agent app to a Web
 
 ## 🚀 Featured projects
 
+🤝 **Contributions welcome:** [Odessie](https://github.com/Son9502/odessie/blob/main/CONTRIBUTING.md) and [Film Log](https://github.com/Son9502/Film-Log/blob/main/CONTRIBUTING.md). Look for `good first issue`.
+
 **Active development**
 
-- 🎂 **[Carmen](https://github.com/Son9502/personal-crm)** – Local-first macOS personal CRM (Python/FastAPI, React/TypeScript, SQLCipher) that drafts birthday and holiday messages ahead of time and sends them through iMessage only after you approve, with a daily digest you can answer by text. Encrypted and on your Mac, with 950+ tests.
-- ✈️ **[Odessie](https://github.com/Son9502/odessie)** – Chat-based travel-planning assistant built with Python, FastAPI, React, Supabase, and an LLM tool-calling agent. V1 searches flights and explains recommendations without booking or taking payment.
-- 🏴‍☠️ **[OPTCG Match Sim](https://github.com/Son9502/optcg)** – Java rules engine and terminal practice tool for One Piece Card Game, with starter decks, legal-move handling, AI opponents, and a text-to-card-effect pipeline.
+- 🎂 **[Carmen](https://github.com/Son9502/personal-crm)** – Local-first macOS personal CRM (Python/FastAPI, React/TypeScript, SQLCipher) that drafts birthday, anniversary, and holiday messages ahead of time, optionally with a local LLM, and sends them through Messages only after you approve, including by replying to its daily digest. Encrypted and on your Mac, with 1,700+ automated tests.
+- ✈️ **[Odessie](https://github.com/Son9502/odessie)** – Chat-based travel agent built with Python, FastAPI, Supabase, and Claude tool calling, with a React web client. V1 learns your preferences, finds flights that fit them, explains each pick with a price estimate, and hands off to the airline's site to book; it never books or takes payment.
+- 🏴‍☠️ **[OPTCG Match Sim](https://github.com/Son9502/optcg)** – Java rules engine and terminal practice tool for the One Piece Card Game: full games with five starter decks, a controller layer that lists every legal move, and a card-text-to-effect pipeline that parses 88% of 2,851 cards. A tunable AI opponent and move advisor are in progress.
 
 **Built, shipped, and maintained**
 
-- 🎞️ **[Film Log](https://filmlog-theta.vercel.app)** ([code](https://github.com/Son9502/Film-Log)) – Offline-first film photography app with roll and frame tracking, scan import, GPS journals, development tools, cloud sync, 28 badges, and sharing.
-- 🔵 **[ColorVerse](https://son9502.github.io/ColorVerse/)** ([code](https://github.com/Son9502/ColorVerse)) – WebGL color-space explorer built with JavaScript and Three.js, featuring RGB/HSL 3-D shapes, color harmonies, and a golf-style color matching game with Firebase leaderboards.
+- 🎞️ **[Film Log](https://filmlog-theta.vercel.app)** ([code](https://github.com/Son9502/Film-Log)) – Offline-first logbook for film photographers (React Native/Expo, TypeScript, Supabase), on phone and web: roll and frame tracking, scan import, a development calculator, a map and journal of every shot, a Claude film advisor, sync across devices, 28 badges, and sharing. Self-hostable.
+- 🔵 **[ColorVerse](https://son9502.github.io/ColorVerse/)** ([code](https://github.com/Son9502/ColorVerse)) – WebGL color-space explorer (JavaScript, Three.js, GLSL) that turns RGB and HSL into a 3-D cube or sphere you peel apart layer by layer, with color harmonies and Color Golf: 17 courses and server-checked Firebase leaderboards.
 
-**On hold**
+**Planning**
 
-- 🃏 **[Wildcard](https://github.com/Son9502/Wildcard)** – Persona-inspired personal-agent app (React Native/Expo, TypeScript, Supabase) with daily planning, relationship tracking, specialized personas, and a progression system.
+- 🃏 **[Role-Playing Life](https://github.com/Son9502/Wildcard)** – MCP server and game engine (Python, Supabase) that turns your life into a game you design: log activity through any MCP-capable agent, and the engine scores it as XP, skills, streaks, and quests, styled by a theme you choose.
 
 ## 🌱 Currently learning
 
